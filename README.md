@@ -1,52 +1,35 @@
-# TechSphere Portfolio
+# Front-End Portfolio Projects
 
-Welcome to the official portfolio of **Stefan de Bruin**, built under the TechSphere Technologies brand.  
-This site serves as a demonstration of Stefan's frontend development skills, UI/UX strategy, and digital product design.
+This repository contains a collection of front-end website concepts and interface projects created by Stefan de Bruin.
 
-🌐 Live Site: [portfolio.techspheretechnologies.com](https://portfolio.techspheretechnologies.com)
+The work was originally assembled under the TechSphere portfolio identity. It is retained here as a record of web-development practice and project exploration; it is not presented as an active business or service offering.
 
----
+## Projects represented
 
-## 🧩 Projects Featured
+| Project | Concept |
+|---|---|
+| BookEase | Service-booking interface |
+| Profolio | Portfolio / profile concept |
+| BiteSize | Digital menu concept |
+| CanvasVault | Online art-gallery concept |
+| EduPost | Educational blog concept |
+| JobPilot | Job-board concept |
 
-| Project        | Type               | Description |
-|----------------|--------------------|-------------|
-| BookEase       | Service Booking UI | Friendly, mobile-first appointment booking site. |
-| Portfolio      | Freelancer Profile | Bold personal branding + service offerings. |
-| BiteSize       | Digital Menu       | Interactive food menu with category filtering. |
-| CanvasVault    | Online Art Gallery | Gallery-first layout with rich visual style. |
-| EduPost        | Educational Blog   | Clean blog layout with contributors & posts. |
-| JobPilot       | Job Board          | Startup-style job listings platform. |
+## Technologies
 
----
+- HTML5
+- Tailwind CSS (CDN)
+- Vanilla JavaScript
+- Responsive layout and interface design
 
-## 🛠 Tech Stack
+## Repository contents
 
-- ✅ HTML5
-- ✅ Tailwind CSS (CDN)
-- ✅ Vanilla JS (for interactions)
-- 🎨 Responsive design for all devices
+The repository includes individual project pages and preview images. The concepts demonstrate front-end layout, visual design, navigation and basic interactive behaviour.
 
-![HTML](https://img.shields.io/badge/Built%20with-HTML5-orange)
-![TailwindCSS](https://img.shields.io/badge/Styled%20with-TailwindCSS-38bdf8)
-![Status](https://img.shields.io/badge/Live-Site-brightgreen)
+## Project status
 
----
+Historical development portfolio. Some demos or external links may no longer be maintained or available.
 
-## 🔍 Live Previews
+## Notes
 
-| Project | Preview |
-|--------|---------|
-| BookEase | ![BookEase](images/BookEasePreview.png) |
-| CanvasVault | ![CanvasVault](images/CanvasVaultPreview.png) |
-| JobPilot | ![JobPilot](images/JobPilotPreview.png) |
-
-### 📂 Direct Project Demos
-
-- [BookEase](https://portfolio.techspheretechnologies.com/project-1-bookease.html)
-- [CanvasVault](https://portfolio.techspheretechnologies.com/project-4-canvasvault.html)
-- [JobPilot](https://portfolio.techspheretechnologies.com/project-6-jobpilot.html)
-
-## 🚀 License
-
-This codebase is public for viewing and educational reference. Please do not clone or replicate commercial designs without permission.
+This repository is preserved as part of my development history. Project concepts should not be interpreted as current commercial products or client services.
